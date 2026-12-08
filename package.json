@@ -61,7 +61,7 @@
     "dependencies": {},
     "overrides": {
         "minimatch": "^5.1.9",
-        "serialize-javascript": "^7.1.0"
+        "serialize-javascript": "^7.1.5"
     },
     "engines": {
         "node": ">= 14"
